@@ -10,6 +10,11 @@ processor alone.
 - **By app:** the mode can follow the application in use. The overlay always shows which mode applies.
 - **Dictionary, history, over 70 languages** (English, Russian and Ukrainian included, others downloaded on request).
 
+> **Note:** Sotto is a personal project, made for fun and learning. It isn't a commercial product, isn't affiliated with
+> or endorsed by Telegram or any other company, and isn't meant to harm, target or compete with anyone. It is provided as
+> is, without warranty of any kind: use it at your own risk, and check the text before relying on it. Names and trademarks
+> belong to their owners.
+
 ## Privacy
 
 Audio is never saved or sent. There is no telemetry. The network is used only when you download a language, or turn on
