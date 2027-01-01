@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ground: #141514;
+  --color-raised: #1d1e1c;
+  --color-line: #2d2f2b;
+  --color-ink: #ecebe5;
+  --color-soft: #a3a49c;
+  --color-live: #ff6a45;
+  --font-sans: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+}
+
+@layer base {
+  html { color-scheme: dark; }
+  body { @apply font-sans text-ink text-[14px] leading-relaxed antialiased select-none; }
+  h1 { @apply font-display text-[26px] font-semibold tracking-tight leading-tight; }
+  h2 { @apply font-display text-[15px] font-semibold; }
+  button:not(:disabled), select, summary { @apply cursor-pointer; }
+  :focus-visible { outline: 2px solid var(--color-live); outline-offset: 2px; }
+  ::selection { background: color-mix(in srgb, var(--color-live) 40%, transparent); }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+}
+
+@layer components {
+  .field { @apply rounded-md border border-line bg-raised px-3 py-1.5 text-ink placeholder:text-soft/70 hover:border-soft/50; transition: border-color 120ms; }
+  .btn { @apply rounded-md border border-line bg-raised px-3 py-1.5 hover:border-soft/60 disabled:opacity-50; transition: border-color 120ms; }
+  .link { @apply rounded text-soft underline-offset-4 hover:text-ink hover:underline; }
+  .key { @apply inline-block font-sans rounded-md border border-line border-b-2 bg-raised px-2.5 py-0.5 font-medium; }
+}

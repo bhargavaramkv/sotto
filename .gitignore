@@ -1,0 +1,7 @@
+node_modules/
+target/
+dist/
+*.log
+src-tauri/gen/schemas/
+src-tauri/resources/models/*
+!src-tauri/resources/models/.gitkeep

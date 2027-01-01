@@ -1,0 +1,17 @@
+[workspace]
+resolver = "2"
+members = ["core", "src-tauri"]
+exclude = ["vendor"]
+
+[profile.release]
+strip = true
+
+# The inference kernels are where optimization pays; building everything this way takes six minutes.
+[profile.release.package.tinyasr]
+codegen-units = 1
+
+# Inference is unusable without optimization, so optimize it in dev builds as well.
+[profile.dev.package.tinyasr]
+opt-level = 3
+[profile.dev.package.sotto-core]
+opt-level = 2

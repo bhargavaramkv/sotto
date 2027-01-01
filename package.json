@@ -1,0 +1,30 @@
+{
+  "name": "sotto",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "models": "node scripts/fetch-models.mjs",
+    "dev": "npm run models && tauri dev",
+    "build": "npm run models && tauri build",
+    "dev:ui": "vite",
+    "build:ui": "tsc --noEmit && vite build",
+    "test": "npm run models && vitest run && cargo test --workspace"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.13.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@tauri-apps/cli": "^2.13.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
